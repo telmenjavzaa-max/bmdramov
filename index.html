@@ -641,10 +641,10 @@ footer .fine { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-t
     grid: '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
   };
   const CATS = [
-    { key: "Хятад драм", label: "Хятад драм", icon: "lotus", c: "#d946ef", home: 1 },
-    { key: "AI драм", label: "AI драм", icon: "fire", c: "#22d3ee", home: 1 },
-    { key: "Холливуд кино", label: "Холливуд кино", icon: "compass", c: "#f59e0b", home: 1 },
-    { key: "+18", label: "Насанд хүрэгчид", icon: "heart", c: "#f43f5e", home: 1 },
+    { key: "Хайр дурлал", label: "Хайр дурлал", icon: "heart", c: "#f43f5e", home: 1 },
+    { key: "Өшөө авалт", label: "Өшөө авалт", icon: "fire", c: "#f97316", home: 1 },
+    { key: "Түүхэн", label: "Түүхэн", icon: "lotus", c: "#d946ef", home: 1 },
+    { key: "Уран зөгнөлт", label: "Уран зөгнөлт", icon: "compass", c: "#22d3ee", home: 1 },
   ];
   const svg = (k) => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICON[k]}</svg>`;
   const tagsOf = (m) => [m.genre, ...(m.tags || [])].filter(Boolean);

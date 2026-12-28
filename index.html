@@ -492,6 +492,7 @@ nav.mob button[aria-current="page"] { color: var(--red); }
 /* Алтлаг шар загвар: алтан товч дээр бараан бичиг */
 .btn.primary, .dchips button[aria-current="page"], .rtabs button[aria-pressed="true"], .badge, .dtag, .dots button[aria-current="true"] { color: #1a1206 !important; }
 .btn.primary:hover { background: #ecbd5c; }
+.badge.soon { color: #fff !important; }
 </style>
 </head>
 <body>
@@ -898,7 +899,7 @@ nav.mob button[aria-current="page"] { color: var(--red); }
   function priceHTML() {
     const ps = subPlans().filter((p) => p.amount >= 1000).sort((a, b) => a.amount - b.amount).slice(0, 3);
     if (!ps.length) return "";
-    return `<section class="price"><div><b>Бүх кино, бүх цуврал</b><p>${ps.map((p) => `${esc(p.title.replace(/ багц$/i, ""))} <em>${fmt(p.amount)}</em>`).join(" · ")}${state.movies.some((m) => m.trailer_url) ? " · трейлер үнэгүй" : ""}</p></div><button class="btn gold" data-buy>Эрх авах</button></section>`;
+    return `<section class="price"><div><b>Бүх кино, бүх драм</b><p>${ps.map((p) => `${esc(p.title.replace(/ багц$/i, ""))} <em>${fmt(p.amount)}</em>`).join(" · ")}${state.movies.some((m) => m.trailer_url) ? " · трейлер үнэгүй" : ""}</p></div><button class="btn gold" data-buy>Эрх авах</button></section>`;
   }
   const genreList = () => {
     const c = new Map();

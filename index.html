@@ -493,6 +493,29 @@ nav.mob button[aria-current="page"] { color: var(--red); }
 .btn.primary, .dchips button[aria-current="page"], .rtabs button[aria-pressed="true"], .badge, .dtag, .dots button[aria-current="true"] { color: #1a1206 !important; }
 .btn.primary:hover { background: #ecbd5c; }
 .badge.soon { color: #fff !important; }
+
+/* === Алтан-хар загвар (захиалагчийн жишээгээр) === */
+:root { --bg:#070504; --bg-2:#070504; --surface:#110d08; --surface-2:#19130a; --line:#5c461c; --fg:#fbf4e6; --muted:#cdb98f; --red:#e9b24a; --red-2:#b8862b; --gold:#f2c35a; }
+body { background: #070504; }
+header.top { background: #070504f2 !important; border-bottom: 0 !important; box-shadow: 0 1px 0 #d9a44188, 0 4px 18px -6px #f2c35a55; }
+.search input { background: transparent !important; border: 1.5px solid #c9993a !important; color: var(--fg); }
+.search input::placeholder { color: #e7d3a6; }
+#userBtn { background: transparent !important; border: 1.5px solid #c9993a !important; }
+.dchips button { background: transparent !important; border: 1.5px solid #b98a32 !important; color: #fbf4e6; font-weight: 600; }
+.dchips button[aria-current="page"] { background: linear-gradient(180deg, #ffd97f, #e2a93c) !important; border-color: #f2c35a !important; color: #1a1206 !important; box-shadow: 0 0 14px #f2c35a66; }
+.btn.primary, .btn.gold, #buyBtn { background: linear-gradient(180deg, #ffd97f 0%, #f0bb4f 55%, #d99a2e 100%) !important; border: 0 !important; color: #1a1206 !important; box-shadow: 0 0 18px #f2c35a66, inset 0 1px 0 #fff3c9; font-weight: 800; }
+.price { background: linear-gradient(180deg, #17110a, #0c0906) !important; border: 1.5px solid #e0ac48 !important; box-shadow: 0 0 22px #f2c35a44, inset 0 0 18px #f2c35a14; }
+.price b { color: #fff; } .price em { color: #ffc95c; }
+.dots button { background: #e0ac48aa !important; } .dots button[aria-current="true"] { background: linear-gradient(90deg, #ffd97f, #e2a93c) !important; }
+.badge, .dtag { background: linear-gradient(180deg, #ffd97f, #e2a93c) !important; color: #1a1206 !important; }
+.badge.soon { background: #000000b3 !important; color: #fff !important; }
+nav.mob { background: #070504f5 !important; border-top: 0 !important; box-shadow: 0 -1px 0 #d9a44188, 0 -4px 18px -6px #f2c35a55; }
+nav.mob button { color: #e9d9b4; } nav.mob button[aria-current="page"] { color: #f2c35a; }
+.genres button, .rtabs button { border-color: #b98a32 !important; background: transparent !important; }
+.rtabs button[aria-pressed="true"] { background: linear-gradient(180deg, #ffd97f, #e2a93c) !important; color: #1a1206 !important; border-color: #f2c35a !important; }
+.genres button[aria-pressed="true"] { color: #f2c35a; border-color: #f2c35a !important; box-shadow: 0 0 10px #f2c35a44; }
+.top10 { background: #0e0a06 !important; border-color: #5c461c !important; }
+.row-head h3 { color: #fff; }
 </style>
 </head>
 <body>

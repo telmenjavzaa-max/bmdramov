@@ -5,6 +5,6 @@ window.KINO_CONFIG = {
   PAYMENTS_ENABLED: true, // QPay (BM_DRAMOV_INVOICE) — QPAY_* secrets оруулсны дараа true
   PHONE_LOGIN: true,       // CallPro SMS (72990969) — PIN мартсан үед
   GOOGLE_LOGIN: true,     // Google OAuth тохируулсны дараа true
-  META_PIXEL_ID: "",
+  META_PIXEL_ID: "1197994312606502",
   FB_PAGE_URL: ""
 };
